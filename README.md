@@ -36,6 +36,8 @@ the following categories:
 
 ## Development
 
+### Using Docker
+
 This site can be previewed locally using Docker.
 
 For macOS / Linux user:
@@ -61,6 +63,16 @@ docker run --rm `
 ```
 
 After startup, visit [localhost:4000](http://localhost:4000) to verify the content.
+
+### Using Ruby
+
+Requires `ruby 3.4.13`:
+
+```
+gem install bundler
+bundler install
+bundler exec jekyll serve --livereload
+```
 
 ---
 

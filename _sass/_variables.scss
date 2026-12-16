@@ -1,0 +1,16 @@
+// Font.
+$font: (
+  primary: ("Lato","Helvetica Neue",Helvetica,sans-serif),
+  secondary: ("Noto Serif",Georgia,serif)
+);
+
+// Palette.
+$accent: #2d72d9 !default;
+$palette: (
+  accent:    $accent,
+  primary:   #6b747a,
+  secondary: #2c343c,
+  meta:      #9ba6ad,
+  border:    #d7d7d7,
+  bg:        #fbfbfb
+);
