@@ -1,0 +1,63 @@
+name: Build and deploy Jekyll
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      BUNDLE_FROZEN: "true"
+      JEKYLL_ENV: production
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4.13"
+          bundler-cache: true
+      - name: Build with locked dependencies
+        run: bundle exec jekyll build
+      - name: Verify generated site and compiled theme CSS
+        shell: bash
+        run: |
+          test -s _site/index.html
+          test -s _site/cv.html || test -s _site/cv/index.html
+          css=_site/assets/css/style.css
+          test -s "$css"
+          grep -qF '.site-header' "$css"
+          if grep -Eq '@(use|forward)[[:space:]]' "$css"; then
+            echo "Uncompiled Sass module directives found in generated CSS" >&2
+            exit 1
+          fi
+          wc -c "$css"
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
