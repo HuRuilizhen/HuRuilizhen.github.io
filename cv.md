@@ -199,7 +199,7 @@ description: "A CV Page of Author"
             <li>Studied scheduling algorithms for directed acyclic graphs (DAGs), with a focus on approximate dynamic programming approaches.</li>
             <li>Led the replication, maintenance, and extension of experimental implementations from prior literature, and conducted large-scale data collection and performance evaluation.</li>
             <li>Co-authored the paper <strong>An Approximate Dynamic Programming Method for Directed Acyclic Graph</strong>, accepted by ICONIP 2024 (Auckland, New Zealand) (<a href="https://link.springer.com/chapter/10.1007/978-981-96-6954-7_15">paper</a>).</li>
-            <li>Served as the primary technical contributor for a patent application on a novel DAG scheduling method and system (CN202410923163.0, <a href="https://xueshu.baidu.com/usercenter/paper/show?paperid=170p0gh0rd580ry0ey610cx0xj149157&svcp_stk=1_3Lg3MlSxXq_HNUFUhQPF_Y29cZqwQ8FpkC0fOxy6BcSD8LYBTinB-J1v97o0rQszVnw_AiaGO5yaKUm5vpYhtS-4apP8kFKCtEHUqAEYbzquabDxYP05QjJu10-CfRXn6hZFWeaGWnEQT4dy-R9YLgV17AKk6JdoS1pN1gzrx7IF4p7SSyr0S71zxeRBH2xh">patent</a>).</li>
+            <li>Served as the primary technical contributor and is listed as the first inventor on a granted Chinese invention patent for a novel DAG scheduling method and system (<a href="https://patents.google.com/patent/CN118656215B/zh">CN118656215B</a>, granted 6 February 2026).</li>
             <li>Maintained an open-source experimental codebase to support reproducibility and benchmarking (<a href="https://github.com/HuRuilizhen/NN-to-DAG/">code</a>).</li>
         </ul>
         <h3>Research on Kolmogorov-Arnold Auto-Encoder for Representation Learning<span>Sep. 2024 - Jan. 2025</span></h3>
@@ -247,9 +247,9 @@ description: "A CV Page of Author"
         <div class="publication-item">
             <div class="publication-title">A Scheduling Method and Related Equipment Applied to Directed Acyclic Graph</div>
             <div class="publication-authors"><strong>Ruilizhen Hu</strong>, Yuqi Ma, Wenye Li, Yungbin Zhao</div>
-            <div class="publication-venue">China National Intellectual Property Administration</div>
+            <div class="publication-venue">China National Intellectual Property Administration · Chinese invention patent CN118656215B · Granted 6 February 2026</div>
             <div class="publication-links">
-                <a href="https://patents.google.com/patent/CN118656215A/en">Patent Link</a>
+                <a href="https://patents.google.com/patent/CN118656215B/zh">Patent Link</a>
             </div>
         </div>
         <div class="publication-item">
